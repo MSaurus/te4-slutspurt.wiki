@@ -10,3 +10,8 @@ Det svåra är hur jag ska strukturera upp mina filer. Jag är så van vid hur R
 Idag påbörjade jag det riktiga projektet och jag satte upp en enkel Sinatra server som bara sa 'Hello World!'. Jag satt även och testade olika sätt att strukturera upp mina filer så att jag kunde hitta ett sätt som passade mig och mitt ändamål. 
 
 Idag var inget så svårt, det var bara lite tråkigt att sitta och sätta upp allt. Men jag fick det iallafall att fungera och min filstruktur fungerar också, än så länge iallafall.
+
+## Torsdag 25 april
+Jag satte upp postgres och connectade då servern till det så att de kunde prata med varandra. Det var inte så svårt eftersom att jag redan hade gjort det en gång innan så skulle bara flytta all kod. Men jag gjorde en egen config för databasen och läser sedan in informationen därifrån, så att jag inte lägger upp viktig information på Github. 
+
+Började även jobba lite på min User Controller, som då ska ta hand om alla request som rör users. Jag gjorde det rätt likt hur Rails fungerar och det är jag ju van vid så det var inga problem. Det jobbiga vart jag ska lägga SQL frågorna, men lägger de bara rakt upp och ner i contollern så länge, så får jag fixa det sen när jag har fått allt att fungera. 
