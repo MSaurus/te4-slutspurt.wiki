@@ -15,3 +15,8 @@ Idag var inget så svårt, det var bara lite tråkigt att sitta och sätta upp a
 Jag satte upp postgres och connectade då servern till det så att de kunde prata med varandra. Det var inte så svårt eftersom att jag redan hade gjort det en gång innan så skulle bara flytta all kod. Men jag gjorde en egen config för databasen och läser sedan in informationen därifrån, så att jag inte lägger upp viktig information på Github. 
 
 Började även jobba lite på min User Controller, som då ska ta hand om alla request som rör users. Jag gjorde det rätt likt hur Rails fungerar och det är jag ju van vid så det var inga problem. Det jobbiga vart jag ska lägga SQL frågorna, men lägger de bara rakt upp och ner i contollern så länge, så får jag fixa det sen när jag har fått allt att fungera. 
+
+## Fredag 26 april
+Jag har fått upp det mesta med user controllern idag med alla views och allt annat som behövs. Jag har gjort så att när man går in på '/user' så ser man alla användare som finns. Sedan kan man gå in på '/users/:id' för att se en specifik användare och även '/users/:id/edit' för att redigera användarens uppgifter. Dock kan man inte ändra uppgifterna för har inte fixat det med SQL än. 
+
+Det som var jobbigt var att sätta upp allt själv från grunden. Man har ju inte gjort det på länge eftersom att man har använt Rails, så man har glömt bort lite hur man ska göra. Men man kommer nog in det snart igen, det är den första controllern som är den jobbigaste.
