@@ -20,3 +20,6 @@ Började även jobba lite på min User Controller, som då ska ta hand om alla r
 Jag har fått upp det mesta med user controllern idag med alla views och allt annat som behövs. Jag har gjort så att när man går in på '/user' så ser man alla användare som finns. Sedan kan man gå in på '/users/:id' för att se en specifik användare och även '/users/:id/edit' för att redigera användarens uppgifter. Dock kan man inte ändra uppgifterna för har inte fixat det med SQL än. 
 
 Det som var jobbigt var att sätta upp allt själv från grunden. Man har ju inte gjort det på länge eftersom att man har använt Rails, så man har glömt bort lite hur man ska göra. Men man kommer nog in det snart igen, det är den första controllern som är den jobbigaste.
+
+## Måndag 29 april
+Idag hände inte så mycket faktiskt. Det var en seg måndag, jobbigt att komma igång att arbeta. Sedan behövde jag uppdatera lite ruby grejer för mina saker slutade fungera lite och det tog också lite tid att kompilera att C bibliotek. Förhoppningsvis blir morgondagen en mer produktiv dag.
