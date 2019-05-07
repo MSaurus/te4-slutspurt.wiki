@@ -23,3 +23,8 @@ Det som var jobbigt var att sätta upp allt själv från grunden. Man har ju int
 
 ## Måndag 29 april
 Idag hände inte så mycket faktiskt. Det var en seg måndag, jobbigt att komma igång att arbeta. Sedan behövde jag uppdatera lite ruby grejer för mina saker slutade fungera lite och det tog också lite tid att kompilera att C bibliotek. Förhoppningsvis blir morgondagen en mer produktiv dag.
+
+## Tisdag 30 april
+Fick reda på att det inte alls var något fel med ruby och rubocop. Det var bara att jag hade ett syntax fel och då förstod inte rubocop vad som hände och då fick man några konstiga fel. Menmen jag löste det tillslut, var bara att jag behövde skriva begin i början av metoden. Började även skriva SQL till de olika requesten så att man kan posta grejer. Så nu kan man skapa användare och sådant.
+
+Det som gick mindre bra idag var ju att försöka tyda felmeddelandet man fick av Rubocop för att lista att det inte var ett lint fel utan att det var ett syntax fel. Google hjälpte inte heller så mycket för de ville bara att jag skulle specificera vilken ruby parser rubocop skulle använda. Men det hjälpte ju ingenting. Tillslut bara testade jag mig fram och hittade att det var ett syntax error. 
