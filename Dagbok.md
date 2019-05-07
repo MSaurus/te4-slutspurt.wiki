@@ -28,3 +28,8 @@ Idag hände inte så mycket faktiskt. Det var en seg måndag, jobbigt att komma 
 Fick reda på att det inte alls var något fel med ruby och rubocop. Det var bara att jag hade ett syntax fel och då förstod inte rubocop vad som hände och då fick man några konstiga fel. Menmen jag löste det tillslut, var bara att jag behövde skriva begin i början av metoden. Började även skriva SQL till de olika requesten så att man kan posta grejer. Så nu kan man skapa användare och sådant.
 
 Det som gick mindre bra idag var ju att försöka tyda felmeddelandet man fick av Rubocop för att lista att det inte var ett lint fel utan att det var ett syntax fel. Google hjälpte inte heller så mycket för de ville bara att jag skulle specificera vilken ruby parser rubocop skulle använda. Men det hjälpte ju ingenting. Tillslut bara testade jag mig fram och hittade att det var ett syntax error. 
+
+## Torsdag 2 maj
+Har skrivit det mesta som har med SQL att göra idag. Har bara delete funktionen kvar. Det som blev ett problem idag var att jag har delat upp credentials och user i olika tables, för lärde mig att det blev enklare att byta mellan olika sätt att logga in på ifall man skulle ändra sig. Men det betydde att jag behövde göra två insert för att få user och credential. Då behövde jag id:et från user för att det är en till en relation, men hade lite problem med hur jag skulle få fram det.
+
+Men med hjälp av Daniel så hittade vi att postgres kan returnera när den har gjort klart kommandot. Så returnerade bara id:et som den precis skapade usern hade fått för att sedan kunna skapa rätt credential och länka dem till rätt user. 
