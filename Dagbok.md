@@ -33,3 +33,6 @@ Det som gick mindre bra idag var ju att försöka tyda felmeddelandet man fick a
 Har skrivit det mesta som har med SQL att göra idag. Har bara delete funktionen kvar. Det som blev ett problem idag var att jag har delat upp credentials och user i olika tables, för lärde mig att det blev enklare att byta mellan olika sätt att logga in på ifall man skulle ändra sig. Men det betydde att jag behövde göra två insert för att få user och credential. Då behövde jag id:et från user för att det är en till en relation, men hade lite problem med hur jag skulle få fram det.
 
 Men med hjälp av Daniel så hittade vi att postgres kan returnera när den har gjort klart kommandot. Så returnerade bara id:et som den precis skapade usern hade fått för att sedan kunna skapa rätt credential och länka dem till rätt user. 
+
+## Fredag 3 maj
+Skrev klart delete grejen idag till user controllern, så idag blev hela user controllern klar. Sedan pratade jag lite med Fredrik om vad jag skulle snacka om och tog fram lite punkter som jag skulle börja skriva på. Sedan resten av dagen satt jag bara och skrev på mitt tal och började ta fram lite information. Funderade även på hur jag ska framföra min presentation, vilka hjälpmedel jag ska använda.
