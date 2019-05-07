@@ -39,3 +39,6 @@ Skrev klart delete grejen idag till user controllern, så idag blev hela user co
 
 ## Måndag 6 maj
 Idag var jag sjuk så gjorde ingenting då, utan vilade hemma
+
+## Tisdag 7 maj
+Inget speciellt hände idag, har bara fortsatt skriva på talet och börjat tänka lite på hur jag ska sätta ihop min powerpoint
