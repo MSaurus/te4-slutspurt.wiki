@@ -36,3 +36,6 @@ Men med hjälp av Daniel så hittade vi att postgres kan returnera när den har 
 
 ## Fredag 3 maj
 Skrev klart delete grejen idag till user controllern, så idag blev hela user controllern klar. Sedan pratade jag lite med Fredrik om vad jag skulle snacka om och tog fram lite punkter som jag skulle börja skriva på. Sedan resten av dagen satt jag bara och skrev på mitt tal och började ta fram lite information. Funderade även på hur jag ska framföra min presentation, vilka hjälpmedel jag ska använda.
+
+## Måndag 6 maj
+Idag var jag sjuk så gjorde ingenting då, utan vilade hemma
